@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+Find me on other websites:
+
+- Bilibili: [切向量](https://space.bilibili.com/96240874)
+- Factorio: [tanvec](https://mods.factorio.com/user/tanvec)
+
+I'm leaving my github name as is so links to me won't expire.
+"cyx" is the acronym of my full name.
+
 <!--
 **cyx2015s/cyx2015s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
